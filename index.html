@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Árbol Binario</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <header>
+
+            <h1>Visualizador de Árbol Binario</h1>
+
+            <p>Inserción dinámica de nodos</p>
+
+        </header>
+
+        <section class="panel">
+
+            <div class="card">
+
+                <h2 class="text-center">Agregar Nodo</h2>
+
+                <input class="input-group mb-2" type="number" id="valorNodo" placeholder="Ingrese un valor">
+
+                <button id="btnAgregar" class="btn btn-primary">
+                    Agregar Nodo
+                </button>
+
+            </div>
+
+            <div class="card">
+
+                <h2 class="text-center">Recorrido</h2>
+
+                <button id="btnInOrden" class="btn btn-primary">InOrden</button>
+            </div>
+            <div class="card gap-2">
+                <h2 class="text-center">Buscar un Nodo</h2>
+                <input id="inputBuscar" type="text" class="input-group mt-2 mb-2" placeholder="Ingrese el valor del Nodo">
+                <button id="btnBuscar" class="btn btn-primary">Buscar Nodo</button>
+                <button id="limpiar" class="btn btn-primary">Limpiar busqueda</button>
+            </div>
+            
+        </section>
+
+        <section class="visor">
+
+            <h2>Árbol</h2>
+
+            <!--
+                JavaScript trabajará únicamente
+                dentro de este UL.
+            -->
+
+            <ul class="tree" id="arbol">
+                
+            </ul>
+
+        </section>
+
+        <section class="resultado">
+
+            <h2>Resultado</h2>
+
+            <div id="salida">
+
+                Esperando recorrido...
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="app.js"></script>
+
+</body>
+
+</html>
